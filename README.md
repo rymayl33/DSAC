@@ -4,14 +4,10 @@ MATLAB implementation of a simplified DSAC framework for CAP 6419 – 3D Compute
 
 ## Requirements
 
-- MATLAB R2026b
+- MATLAB
 - Computer Vision, Deep Learning, Optimization, and Image Processing Toolboxes
 
-Run all commands from the project root:
-
-```matlab
-addpath(genpath(pwd))
-```
+Run all commands from the project root
 
 ## Dataset
 
@@ -49,7 +45,7 @@ run('experiments/testOfficeHypothesisCount.m')
 run('experiments/evaluateOfficeTest.m')
 ```
 
-### 3. Generate report figures
+### 3. Generate figures
 
 ```matlab
 run('figures/plotImplementationDiagram.m')

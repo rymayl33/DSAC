@@ -1,0 +1,26 @@
+# Raw datasets
+data/office/
+
+# Generated datasets
+data/processed/
+
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+slprj/
+codegen/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk

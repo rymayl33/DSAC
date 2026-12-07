@@ -67,8 +67,6 @@ Numerical results are saved in `results/office/`, final test tables in `results/
 | `experiments/` | Training scripts, tests, and ablations |
 | `figures/` | Report figure generation |
 
-Optional synthetic experiments can be run using `prepareDataset.m`, `trainComponentwise.m`, `trainDSAC.m`, and `trainSoftAM.m` in `experiments/`.
-
 ## Implementation Notes
 
 The implementation uses 200 correspondences and 256 accepted hypotheses per frame. A lightweight MLP scores sorted reprojection errors. Both linear and logarithmic pretraining targets are evaluated, along with refinement-aware DSAC training. Unlike the original paper, correspondences are constructed using depth and ground-truth poses rather than learned RGB scene coordinates; only the scoring network is trained.
